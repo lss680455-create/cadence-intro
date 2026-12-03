@@ -1,0 +1,10 @@
+{
+  "name": "cadence-intro-capture",
+  "private": true,
+  "scripts": {
+    "record": "node record-cadence.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.62.0"
+  }
+}

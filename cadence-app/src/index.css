@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-app: #0b0c0f;
+  --bg-panel: #111318;
+  --bg-elevated: #171a22;
+  --bg-hover: #1f2430;
+  --bg-active: #252b38;
+  --bg-input: #0d0f14;
+  --bg-well: #090a0d;
+  --bg-lcd: #0a0c10;
+  --bg-rack: #13161d;
+  --border-subtle: rgba(255, 255, 255, 0.075);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --border-highlight: rgba(255, 255, 255, 0.05);
+  --text-primary: #eceef3;
+  --text-secondary: #949cad;
+  --text-muted: #5f6778;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --diff-add: #22c55e;
+  --diff-add-soft: rgba(34, 197, 94, 0.18);
+  --diff-del: #ef4444;
+  --diff-del-soft: rgba(239, 68, 68, 0.16);
+  --diff-mod: #f59e0b;
+  --diff-mod-soft: rgba(245, 158, 11, 0.18);
+  --grid-line: rgba(255, 255, 255, 0.042);
+  --grid-beat: rgba(255, 255, 255, 0.085);
+  --grid-bar: rgba(255, 255, 255, 0.17);
+  --grid-phrase-alt: rgba(255, 255, 255, 0.018);
+  --grid-scale-bg: rgba(255, 255, 255, 0.024);
+  --grid-nonscale-bg: rgba(0, 0, 0, 0.28);
+  --key-white: #d5dae4;
+  --key-white-hover: #edf1f8;
+  --key-black: #171a22;
+  --key-black-hover: #252b38;
+  --key-active: #3b82f6;
+  --key-border: rgba(0, 0, 0, 0.45);
+  --meter-bg: #08090c;
+  --meter-green: #22c55e;
+  --meter-amber: #f59e0b;
+  --meter-red: #ef4444;
+  --knob-track: rgba(255, 255, 255, 0.12);
+  --shadow-popover: 0 16px 38px rgba(0, 0, 0, 0.62);
+}
+
+[data-theme="light"] {
+  --bg-app: #f3f5f8;
+  --bg-panel: #ffffff;
+  --bg-elevated: #f6f8fb;
+  --bg-hover: #eaedf3;
+  --bg-active: #dfe4ee;
+  --bg-input: #ffffff;
+  --bg-well: #e5e9f0;
+  --bg-lcd: #edf0f5;
+  --bg-rack: #f7f9fc;
+  --border-subtle: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.18);
+  --border-highlight: rgba(255, 255, 255, 0.85);
+  --text-primary: #111827;
+  --text-secondary: #475569;
+  --text-muted: #7c8597;
+  --accent: #2563eb;
+  --accent-soft: rgba(37, 99, 235, 0.12);
+  --diff-add: #15803d;
+  --diff-add-soft: rgba(21, 128, 61, 0.14);
+  --diff-del: #dc2626;
+  --diff-del-soft: rgba(220, 38, 38, 0.12);
+  --diff-mod: #b45309;
+  --diff-mod-soft: rgba(180, 83, 9, 0.14);
+  --grid-line: rgba(15, 23, 42, 0.055);
+  --grid-beat: rgba(15, 23, 42, 0.11);
+  --grid-bar: rgba(15, 23, 42, 0.21);
+  --grid-phrase-alt: rgba(15, 23, 42, 0.025);
+  --grid-scale-bg: rgba(15, 23, 42, 0.01);
+  --grid-nonscale-bg: rgba(15, 23, 42, 0.065);
+  --key-white: #f9fafb;
+  --key-white-hover: #e5eaf3;
+  --key-black: #232936;
+  --key-black-hover: #333b4d;
+  --key-active: #2563eb;
+  --key-border: rgba(15, 23, 42, 0.18);
+  --meter-bg: #dde2eb;
+  --meter-green: #16a34a;
+  --meter-amber: #d97706;
+  --meter-red: #dc2626;
+  --knob-track: rgba(15, 23, 42, 0.15);
+  --shadow-popover: 0 12px 32px rgba(15, 23, 42, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 12.5px;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.studio-well {
+  background-color: var(--bg-well);
+  border: 1px solid var(--border-subtle);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.22);
+}
+
+.studio-lcd {
+  background-color: var(--bg-lcd);
+  border: 1px solid var(--border-strong);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.28);
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* Ultra-slim Codex-style scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

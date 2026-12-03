@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+.build/
+__pycache__/
+*.pyc
+*.partial.mp4
+.env
+.env.*
+local-config*.json
+*.log

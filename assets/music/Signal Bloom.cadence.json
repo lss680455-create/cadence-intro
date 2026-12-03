@@ -1,0 +1,4567 @@
+{
+  "meta": {
+    "id": "proj_1079_cfv7",
+    "name": "Signal Bloom",
+    "bpm": 120,
+    "timeSignature": [
+      4,
+      4
+    ],
+    "keyRoot": "F#",
+    "scale": "Minor",
+    "totalBars": 61,
+    "ppq": 480
+  },
+  "loopEnabled": false,
+  "loopRange": [
+    1,
+    8
+  ],
+  "markers": [],
+  "chordTrack": [],
+  "tracks": [
+    {
+      "id": "kick",
+      "name": "Low Tide Kick",
+      "type": "drums",
+      "color": "#f59e0b",
+      "instrumentId": "inst_808_kit",
+      "instrumentMacros": {
+        "punch": 64,
+        "tone": 48,
+        "decay": 55,
+        "room": 22
+      },
+      "fxChain": [],
+      "volumeDb": -9,
+      "pan": 0,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 0,
+      "sendDelay": 0
+    },
+    {
+      "id": "clap",
+      "name": "Palm Clap & Rim",
+      "type": "drums",
+      "color": "#fb923c",
+      "instrumentId": "inst_session_kit",
+      "instrumentMacros": {
+        "punch": 64,
+        "tone": 48,
+        "decay": 55,
+        "room": 22
+      },
+      "fxChain": [],
+      "volumeDb": -16,
+      "pan": -8,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 16,
+      "sendDelay": 0
+    },
+    {
+      "id": "hats",
+      "name": "Shaker & Air Hats",
+      "type": "drums",
+      "color": "#facc15",
+      "instrumentId": "inst_boom_bap_kit",
+      "instrumentMacros": {
+        "punch": 64,
+        "tone": 48,
+        "decay": 55,
+        "room": 22
+      },
+      "fxChain": [],
+      "volumeDb": -19,
+      "pan": 14,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 10,
+      "sendDelay": 0
+    },
+    {
+      "id": "sub",
+      "name": "Tidal Sub",
+      "type": "midi",
+      "color": "#4ade80",
+      "instrumentId": "inst_analog_sub",
+      "instrumentMacros": {
+        "cutoff": 46,
+        "resonance": 16,
+        "attack": 4,
+        "release": 28
+      },
+      "fxChain": [],
+      "volumeDb": -9,
+      "pan": 0,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 0,
+      "sendDelay": 0
+    },
+    {
+      "id": "bass",
+      "name": "Juno Pulse",
+      "type": "midi",
+      "color": "#34d399",
+      "instrumentId": "inst_juno_bass",
+      "instrumentMacros": {
+        "cutoff": 64,
+        "resonance": 30,
+        "attack": 2,
+        "release": 22
+      },
+      "fxChain": [],
+      "volumeDb": -15,
+      "pan": 0,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 4,
+      "sendDelay": 4
+    },
+    {
+      "id": "pad",
+      "name": "Prismatic Pad",
+      "type": "midi",
+      "color": "#818cf8",
+      "instrumentId": "inst_velvet_pad",
+      "instrumentMacros": {
+        "cutoff": 48,
+        "resonance": 15,
+        "attack": 58,
+        "release": 72
+      },
+      "fxChain": [],
+      "volumeDb": -20,
+      "pan": -13,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 26,
+      "sendDelay": 4
+    },
+    {
+      "id": "arp",
+      "name": "Glass Arpeggio",
+      "type": "midi",
+      "color": "#22d3ee",
+      "instrumentId": "inst_sine_pluck",
+      "instrumentMacros": {
+        "cutoff": 70,
+        "resonance": 18,
+        "attack": 2,
+        "release": 42
+      },
+      "fxChain": [],
+      "volumeDb": -19,
+      "pan": 17,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 15,
+      "sendDelay": 19
+    },
+    {
+      "id": "lead",
+      "name": "Neon Lead",
+      "type": "midi",
+      "color": "#f472b6",
+      "instrumentId": "inst_mono_lead",
+      "instrumentMacros": {
+        "cutoff": 74,
+        "resonance": 28,
+        "attack": 10,
+        "release": 35
+      },
+      "fxChain": [],
+      "volumeDb": -15,
+      "pan": 4,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 14,
+      "sendDelay": 9
+    },
+    {
+      "id": "keys",
+      "name": "Electric Piano Reflections",
+      "type": "midi",
+      "color": "#60a5fa",
+      "instrumentId": "inst_rhodes_mk1",
+      "instrumentMacros": {
+        "tone": 58,
+        "attack": 4,
+        "release": 46,
+        "width": 34
+      },
+      "fxChain": [],
+      "volumeDb": -19,
+      "pan": -20,
+      "mute": false,
+      "solo": false,
+      "armed": false,
+      "locked": false,
+      "sendReverb": 26,
+      "sendDelay": 12
+    }
+  ],
+  "returnBuses": [
+    {
+      "id": "ret_reverb",
+      "name": "Return A · Reverb",
+      "color": "#38bdf8",
+      "volumeDb": -4,
+      "pan": 0,
+      "mute": false,
+      "fxChain": [
+        {
+          "id": "fxinst_1080_vpvq",
+          "fxTypeId": "fx_reverb",
+          "name": "Plate Reverb",
+          "category": "Space",
+          "bypassed": false,
+          "mix": 100,
+          "presetName": "Lush Rhodes Plate",
+          "sidechainSourceTrackId": null,
+          "params": [
+            {
+              "id": "decay",
+              "name": "Decay",
+              "value": 2.1,
+              "min": 0.3,
+              "max": 8,
+              "step": 0.1,
+              "unit": "s"
+            },
+            {
+              "id": "preDelay",
+              "name": "Pre-Delay",
+              "value": 22,
+              "min": 0,
+              "max": 120,
+              "step": 2,
+              "unit": "ms"
+            },
+            {
+              "id": "damping",
+              "name": "Damping",
+              "value": 48,
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "unit": "%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ret_delay",
+      "name": "Return B · Delay",
+      "color": "#c084fc",
+      "volumeDb": -6,
+      "pan": 0,
+      "mute": false,
+      "fxChain": [
+        {
+          "id": "fxinst_1081_fnse",
+          "fxTypeId": "fx_delay",
+          "name": "Tape Echo",
+          "category": "Space",
+          "bypassed": false,
+          "mix": 100,
+          "presetName": "Dotted 8th Bounce",
+          "sidechainSourceTrackId": null,
+          "params": [
+            {
+              "id": "division",
+              "name": "Time (1/16ths)",
+              "value": 3,
+              "min": 1,
+              "max": 16,
+              "step": 1,
+              "unit": "step"
+            },
+            {
+              "id": "feedback",
+              "name": "Feedback",
+              "value": 38,
+              "min": 0,
+              "max": 88,
+              "step": 1,
+              "unit": "%"
+            },
+            {
+              "id": "tone",
+              "name": "Tape Tone",
+              "value": 48,
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "unit": "%"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "master": {
+    "volumeDb": 0,
+    "mono": false,
+    "fxChain": [
+      {
+        "id": "fxinst_1082_1hmf",
+        "fxTypeId": "fx_comp",
+        "name": "Bus Compressor",
+        "category": "Dynamics",
+        "bypassed": false,
+        "mix": 65,
+        "presetName": "Gentle Glue",
+        "sidechainSourceTrackId": null,
+        "params": [
+          {
+            "id": "threshold",
+            "name": "Threshold",
+            "value": -14,
+            "min": -40,
+            "max": 0,
+            "step": 0.5,
+            "unit": "dB"
+          },
+          {
+            "id": "ratio",
+            "name": "Ratio",
+            "value": 2.2,
+            "min": 1.2,
+            "max": 12,
+            "step": 0.2,
+            "unit": ":1"
+          },
+          {
+            "id": "attack",
+            "name": "Attack",
+            "value": 20,
+            "min": 1,
+            "max": 80,
+            "step": 1,
+            "unit": "ms"
+          },
+          {
+            "id": "release",
+            "name": "Release",
+            "value": 140,
+            "min": 20,
+            "max": 500,
+            "step": 10,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "id": "fxinst_1083_4hsg",
+        "fxTypeId": "fx_limiter",
+        "name": "Transparent Limiter",
+        "category": "Dynamics",
+        "bypassed": false,
+        "mix": 100,
+        "presetName": "Mastering Safe",
+        "sidechainSourceTrackId": null,
+        "params": [
+          {
+            "id": "ceiling",
+            "name": "Ceiling",
+            "value": -1,
+            "min": -6,
+            "max": 0,
+            "step": 0.1,
+            "unit": "dB"
+          },
+          {
+            "id": "gain",
+            "name": "Drive",
+            "value": 3,
+            "min": 0,
+            "max": 14,
+            "step": 0.5,
+            "unit": "dB"
+          },
+          {
+            "id": "release",
+            "name": "Release",
+            "value": 90,
+            "min": 10,
+            "max": 300,
+            "step": 5,
+            "unit": "ms"
+          }
+        ]
+      }
+    ]
+  },
+  "clips": [
+    {
+      "id": "pad_1",
+      "trackId": "pad",
+      "name": "First Light",
+      "startBar": 1,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "pad_1_0",
+          "pitch": 57,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 49
+        },
+        {
+          "id": "pad_1_1",
+          "pitch": 61,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_1_2",
+          "pitch": 64,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 52
+        },
+        {
+          "id": "pad_1_3",
+          "pitch": 68,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_1_4",
+          "pitch": 57,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 49
+        },
+        {
+          "id": "pad_1_5",
+          "pitch": 61,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_1_6",
+          "pitch": 62,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 52
+        },
+        {
+          "id": "pad_1_7",
+          "pitch": 66,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_1_8",
+          "pitch": 57,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 49
+        },
+        {
+          "id": "pad_1_9",
+          "pitch": 59,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_1_10",
+          "pitch": 61,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_1_11",
+          "pitch": 64,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 52
+        },
+        {
+          "id": "pad_1_12",
+          "pitch": 56,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 48
+        },
+        {
+          "id": "pad_1_13",
+          "pitch": 59,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 49
+        },
+        {
+          "id": "pad_1_14",
+          "pitch": 61,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 50
+        },
+        {
+          "id": "pad_1_15",
+          "pitch": 64,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 50
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "arp_1",
+      "trackId": "arp",
+      "name": "First Light",
+      "startBar": 1,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "arp_1_0",
+          "pitch": 64,
+          "startBeat": 0.5,
+          "durationBeats": 0.5,
+          "velocity": 56
+        },
+        {
+          "id": "arp_1_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 0.5,
+          "velocity": 60
+        },
+        {
+          "id": "arp_1_2",
+          "pitch": 73,
+          "startBeat": 2.5,
+          "durationBeats": 0.5,
+          "velocity": 63
+        },
+        {
+          "id": "arp_1_3",
+          "pitch": 69,
+          "startBeat": 3,
+          "durationBeats": 0.5,
+          "velocity": 55
+        },
+        {
+          "id": "arp_1_4",
+          "pitch": 66,
+          "startBeat": 4.5,
+          "durationBeats": 0.5,
+          "velocity": 58
+        },
+        {
+          "id": "arp_1_5",
+          "pitch": 69,
+          "startBeat": 5,
+          "durationBeats": 0.5,
+          "velocity": 61
+        },
+        {
+          "id": "arp_1_6",
+          "pitch": 73,
+          "startBeat": 6,
+          "durationBeats": 0.5,
+          "velocity": 59
+        },
+        {
+          "id": "arp_1_7",
+          "pitch": 64,
+          "startBeat": 8.5,
+          "durationBeats": 0.5,
+          "velocity": 56
+        },
+        {
+          "id": "arp_1_8",
+          "pitch": 71,
+          "startBeat": 9.5,
+          "durationBeats": 0.5,
+          "velocity": 62
+        },
+        {
+          "id": "arp_1_9",
+          "pitch": 76,
+          "startBeat": 10.5,
+          "durationBeats": 0.5,
+          "velocity": 65
+        },
+        {
+          "id": "arp_1_10",
+          "pitch": 73,
+          "startBeat": 11,
+          "durationBeats": 0.5,
+          "velocity": 58
+        },
+        {
+          "id": "arp_1_11",
+          "pitch": 68,
+          "startBeat": 12.5,
+          "durationBeats": 0.5,
+          "velocity": 59
+        },
+        {
+          "id": "arp_1_12",
+          "pitch": 73,
+          "startBeat": 13.5,
+          "durationBeats": 0.5,
+          "velocity": 62
+        },
+        {
+          "id": "arp_1_13",
+          "pitch": 71,
+          "startBeat": 15,
+          "durationBeats": 0.5,
+          "velocity": 56
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "keys_1",
+      "trackId": "keys",
+      "name": "First Light",
+      "startBar": 1,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "keys_1_0",
+          "pitch": 61,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_1_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 56
+        },
+        {
+          "id": "keys_1_2",
+          "pitch": 57,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 45
+        },
+        {
+          "id": "keys_1_3",
+          "pitch": 64,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 46
+        },
+        {
+          "id": "keys_1_4",
+          "pitch": 57,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_1_5",
+          "pitch": 66,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 58
+        },
+        {
+          "id": "keys_1_6",
+          "pitch": 61,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 45
+        },
+        {
+          "id": "keys_1_7",
+          "pitch": 69,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 47
+        },
+        {
+          "id": "keys_1_8",
+          "pitch": 57,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_1_9",
+          "pitch": 71,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 58
+        },
+        {
+          "id": "keys_1_10",
+          "pitch": 61,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 45
+        },
+        {
+          "id": "keys_1_11",
+          "pitch": 64,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 46
+        },
+        {
+          "id": "keys_1_12",
+          "pitch": 56,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_1_13",
+          "pitch": 61,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 56
+        },
+        {
+          "id": "keys_1_14",
+          "pitch": 56,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 49
+        },
+        {
+          "id": "keys_1_15",
+          "pitch": 59,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 50
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "kick_9",
+      "trackId": "kick",
+      "name": "Draw In",
+      "startBar": 9,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "kick_9_0",
+          "pitch": 36,
+          "startBeat": 0,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "kick_9_1",
+          "pitch": 36,
+          "startBeat": 1,
+          "durationBeats": 0.25,
+          "velocity": 93
+        },
+        {
+          "id": "kick_9_2",
+          "pitch": 36,
+          "startBeat": 2,
+          "durationBeats": 0.25,
+          "velocity": 96
+        },
+        {
+          "id": "kick_9_3",
+          "pitch": 36,
+          "startBeat": 3,
+          "durationBeats": 0.25,
+          "velocity": 91
+        },
+        {
+          "id": "kick_9_4",
+          "pitch": 36,
+          "startBeat": 4,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "kick_9_5",
+          "pitch": 36,
+          "startBeat": 5,
+          "durationBeats": 0.25,
+          "velocity": 93
+        },
+        {
+          "id": "kick_9_6",
+          "pitch": 36,
+          "startBeat": 6,
+          "durationBeats": 0.25,
+          "velocity": 96
+        },
+        {
+          "id": "kick_9_7",
+          "pitch": 36,
+          "startBeat": 7,
+          "durationBeats": 0.25,
+          "velocity": 91
+        },
+        {
+          "id": "kick_9_8",
+          "pitch": 36,
+          "startBeat": 7.75,
+          "durationBeats": 0.25,
+          "velocity": 71
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "hats_9",
+      "trackId": "hats",
+      "name": "Draw In",
+      "startBar": 9,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "hats_9_0",
+          "pitch": 42,
+          "startBeat": 0.5,
+          "durationBeats": 0.25,
+          "velocity": 75
+        },
+        {
+          "id": "hats_9_1",
+          "pitch": 46,
+          "startBeat": 1.5,
+          "durationBeats": 0.375,
+          "velocity": 80
+        },
+        {
+          "id": "hats_9_2",
+          "pitch": 44,
+          "startBeat": 2.25,
+          "durationBeats": 0.125,
+          "velocity": 49
+        },
+        {
+          "id": "hats_9_3",
+          "pitch": 42,
+          "startBeat": 2.5,
+          "durationBeats": 0.25,
+          "velocity": 73
+        },
+        {
+          "id": "hats_9_4",
+          "pitch": 46,
+          "startBeat": 3.5,
+          "durationBeats": 0.375,
+          "velocity": 84
+        },
+        {
+          "id": "hats_9_5",
+          "pitch": 42,
+          "startBeat": 4.5,
+          "durationBeats": 0.25,
+          "velocity": 76
+        },
+        {
+          "id": "hats_9_6",
+          "pitch": 46,
+          "startBeat": 5.5,
+          "durationBeats": 0.375,
+          "velocity": 80
+        },
+        {
+          "id": "hats_9_7",
+          "pitch": 42,
+          "startBeat": 6.25,
+          "durationBeats": 0.125,
+          "velocity": 53
+        },
+        {
+          "id": "hats_9_8",
+          "pitch": 44,
+          "startBeat": 6.5,
+          "durationBeats": 0.25,
+          "velocity": 69
+        },
+        {
+          "id": "hats_9_9",
+          "pitch": 46,
+          "startBeat": 7.5,
+          "durationBeats": 0.375,
+          "velocity": 86
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "sub_9",
+      "trackId": "sub",
+      "name": "Draw In",
+      "startBar": 9,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "sub_9_0",
+          "pitch": 30,
+          "startBeat": 0.5,
+          "durationBeats": 1,
+          "velocity": 84
+        },
+        {
+          "id": "sub_9_1",
+          "pitch": 30,
+          "startBeat": 2.5,
+          "durationBeats": 0.75,
+          "velocity": 80
+        },
+        {
+          "id": "sub_9_2",
+          "pitch": 37,
+          "startBeat": 3.5,
+          "durationBeats": 0.5,
+          "velocity": 71
+        },
+        {
+          "id": "sub_9_3",
+          "pitch": 38,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 84
+        },
+        {
+          "id": "sub_9_4",
+          "pitch": 38,
+          "startBeat": 6.5,
+          "durationBeats": 0.75,
+          "velocity": 80
+        },
+        {
+          "id": "sub_9_5",
+          "pitch": 33,
+          "startBeat": 7.5,
+          "durationBeats": 0.5,
+          "velocity": 71
+        },
+        {
+          "id": "sub_9_6",
+          "pitch": 33,
+          "startBeat": 8.5,
+          "durationBeats": 1,
+          "velocity": 84
+        },
+        {
+          "id": "sub_9_7",
+          "pitch": 33,
+          "startBeat": 10.5,
+          "durationBeats": 0.75,
+          "velocity": 80
+        },
+        {
+          "id": "sub_9_8",
+          "pitch": 40,
+          "startBeat": 11.5,
+          "durationBeats": 0.5,
+          "velocity": 71
+        },
+        {
+          "id": "sub_9_9",
+          "pitch": 40,
+          "startBeat": 12.5,
+          "durationBeats": 1,
+          "velocity": 84
+        },
+        {
+          "id": "sub_9_10",
+          "pitch": 40,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 80
+        },
+        {
+          "id": "sub_9_11",
+          "pitch": 35,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 69
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "pad_9",
+      "trackId": "pad",
+      "name": "Draw In",
+      "startBar": 9,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "pad_9_0",
+          "pitch": 57,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 62
+        },
+        {
+          "id": "pad_9_1",
+          "pitch": 61,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 64
+        },
+        {
+          "id": "pad_9_2",
+          "pitch": 64,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 66
+        },
+        {
+          "id": "pad_9_3",
+          "pitch": 68,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 64
+        },
+        {
+          "id": "pad_9_4",
+          "pitch": 57,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 62
+        },
+        {
+          "id": "pad_9_5",
+          "pitch": 61,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 64
+        },
+        {
+          "id": "pad_9_6",
+          "pitch": 62,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 66
+        },
+        {
+          "id": "pad_9_7",
+          "pitch": 66,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 64
+        },
+        {
+          "id": "pad_9_8",
+          "pitch": 57,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 62
+        },
+        {
+          "id": "pad_9_9",
+          "pitch": 59,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 64
+        },
+        {
+          "id": "pad_9_10",
+          "pitch": 61,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 64
+        },
+        {
+          "id": "pad_9_11",
+          "pitch": 64,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 66
+        },
+        {
+          "id": "pad_9_12",
+          "pitch": 56,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 60
+        },
+        {
+          "id": "pad_9_13",
+          "pitch": 59,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 62
+        },
+        {
+          "id": "pad_9_14",
+          "pitch": 61,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 64
+        },
+        {
+          "id": "pad_9_15",
+          "pitch": 64,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 64
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "arp_9",
+      "trackId": "arp",
+      "name": "Draw In",
+      "startBar": 9,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "arp_9_0",
+          "pitch": 64,
+          "startBeat": 0.5,
+          "durationBeats": 0.5,
+          "velocity": 71
+        },
+        {
+          "id": "arp_9_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 0.5,
+          "velocity": 76
+        },
+        {
+          "id": "arp_9_2",
+          "pitch": 73,
+          "startBeat": 2.5,
+          "durationBeats": 0.5,
+          "velocity": 80
+        },
+        {
+          "id": "arp_9_3",
+          "pitch": 69,
+          "startBeat": 3,
+          "durationBeats": 0.5,
+          "velocity": 69
+        },
+        {
+          "id": "arp_9_4",
+          "pitch": 66,
+          "startBeat": 4.5,
+          "durationBeats": 0.5,
+          "velocity": 73
+        },
+        {
+          "id": "arp_9_5",
+          "pitch": 69,
+          "startBeat": 5,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "arp_9_6",
+          "pitch": 73,
+          "startBeat": 6,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "arp_9_7",
+          "pitch": 64,
+          "startBeat": 8.5,
+          "durationBeats": 0.5,
+          "velocity": 71
+        },
+        {
+          "id": "arp_9_8",
+          "pitch": 71,
+          "startBeat": 9.5,
+          "durationBeats": 0.5,
+          "velocity": 78
+        },
+        {
+          "id": "arp_9_9",
+          "pitch": 76,
+          "startBeat": 10.5,
+          "durationBeats": 0.5,
+          "velocity": 82
+        },
+        {
+          "id": "arp_9_10",
+          "pitch": 73,
+          "startBeat": 11,
+          "durationBeats": 0.5,
+          "velocity": 73
+        },
+        {
+          "id": "arp_9_11",
+          "pitch": 68,
+          "startBeat": 12.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "arp_9_12",
+          "pitch": 73,
+          "startBeat": 13.5,
+          "durationBeats": 0.5,
+          "velocity": 78
+        },
+        {
+          "id": "arp_9_13",
+          "pitch": 71,
+          "startBeat": 15,
+          "durationBeats": 0.5,
+          "velocity": 71
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "kick_17",
+      "trackId": "kick",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "kick_17_0",
+          "pitch": 36,
+          "startBeat": 0,
+          "durationBeats": 0.25,
+          "velocity": 104
+        },
+        {
+          "id": "kick_17_1",
+          "pitch": 36,
+          "startBeat": 1,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "kick_17_2",
+          "pitch": 36,
+          "startBeat": 2,
+          "durationBeats": 0.25,
+          "velocity": 102
+        },
+        {
+          "id": "kick_17_3",
+          "pitch": 36,
+          "startBeat": 3,
+          "durationBeats": 0.25,
+          "velocity": 96
+        },
+        {
+          "id": "kick_17_4",
+          "pitch": 36,
+          "startBeat": 4,
+          "durationBeats": 0.25,
+          "velocity": 104
+        },
+        {
+          "id": "kick_17_5",
+          "pitch": 36,
+          "startBeat": 5,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "kick_17_6",
+          "pitch": 36,
+          "startBeat": 6,
+          "durationBeats": 0.25,
+          "velocity": 102
+        },
+        {
+          "id": "kick_17_7",
+          "pitch": 36,
+          "startBeat": 7,
+          "durationBeats": 0.25,
+          "velocity": 96
+        },
+        {
+          "id": "kick_17_8",
+          "pitch": 36,
+          "startBeat": 7.75,
+          "durationBeats": 0.25,
+          "velocity": 75
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "clap_17",
+      "trackId": "clap",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "clap_17_0",
+          "pitch": 39,
+          "startBeat": 1,
+          "durationBeats": 0.25,
+          "velocity": 94
+        },
+        {
+          "id": "clap_17_1",
+          "pitch": 39,
+          "startBeat": 3,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "clap_17_2",
+          "pitch": 39,
+          "startBeat": 5,
+          "durationBeats": 0.25,
+          "velocity": 94
+        },
+        {
+          "id": "clap_17_3",
+          "pitch": 37,
+          "startBeat": 6.75,
+          "durationBeats": 0.125,
+          "velocity": 44
+        },
+        {
+          "id": "clap_17_4",
+          "pitch": 39,
+          "startBeat": 7,
+          "durationBeats": 0.25,
+          "velocity": 98
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "hats_17",
+      "trackId": "hats",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "hats_17_0",
+          "pitch": 42,
+          "startBeat": 0.5,
+          "durationBeats": 0.25,
+          "velocity": 79
+        },
+        {
+          "id": "hats_17_1",
+          "pitch": 46,
+          "startBeat": 1.5,
+          "durationBeats": 0.375,
+          "velocity": 84
+        },
+        {
+          "id": "hats_17_2",
+          "pitch": 44,
+          "startBeat": 2.25,
+          "durationBeats": 0.125,
+          "velocity": 52
+        },
+        {
+          "id": "hats_17_3",
+          "pitch": 42,
+          "startBeat": 2.5,
+          "durationBeats": 0.25,
+          "velocity": 77
+        },
+        {
+          "id": "hats_17_4",
+          "pitch": 46,
+          "startBeat": 3.5,
+          "durationBeats": 0.375,
+          "velocity": 88
+        },
+        {
+          "id": "hats_17_5",
+          "pitch": 42,
+          "startBeat": 4.5,
+          "durationBeats": 0.25,
+          "velocity": 81
+        },
+        {
+          "id": "hats_17_6",
+          "pitch": 46,
+          "startBeat": 5.5,
+          "durationBeats": 0.375,
+          "velocity": 84
+        },
+        {
+          "id": "hats_17_7",
+          "pitch": 42,
+          "startBeat": 6.25,
+          "durationBeats": 0.125,
+          "velocity": 56
+        },
+        {
+          "id": "hats_17_8",
+          "pitch": 44,
+          "startBeat": 6.5,
+          "durationBeats": 0.25,
+          "velocity": 73
+        },
+        {
+          "id": "hats_17_9",
+          "pitch": 46,
+          "startBeat": 7.5,
+          "durationBeats": 0.375,
+          "velocity": 90
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "sub_17",
+      "trackId": "sub",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "sub_17_0",
+          "pitch": 30,
+          "startBeat": 0.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_17_1",
+          "pitch": 30,
+          "startBeat": 2.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_17_2",
+          "pitch": 37,
+          "startBeat": 3.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "sub_17_3",
+          "pitch": 38,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_17_4",
+          "pitch": 38,
+          "startBeat": 6.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_17_5",
+          "pitch": 33,
+          "startBeat": 7.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "sub_17_6",
+          "pitch": 33,
+          "startBeat": 8.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_17_7",
+          "pitch": 33,
+          "startBeat": 10.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_17_8",
+          "pitch": 40,
+          "startBeat": 11.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "sub_17_9",
+          "pitch": 40,
+          "startBeat": 12.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_17_10",
+          "pitch": 40,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_17_11",
+          "pitch": 35,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 73
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "bass_17",
+      "trackId": "bass",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "bass_17_0",
+          "pitch": 54,
+          "startBeat": 1.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_17_1",
+          "pitch": 49,
+          "startBeat": 2.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_17_2",
+          "pitch": 52,
+          "startBeat": 3.25,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "bass_17_3",
+          "pitch": 50,
+          "startBeat": 5.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_17_4",
+          "pitch": 54,
+          "startBeat": 6.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_17_5",
+          "pitch": 49,
+          "startBeat": 7.25,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "bass_17_6",
+          "pitch": 45,
+          "startBeat": 9.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_17_7",
+          "pitch": 52,
+          "startBeat": 10.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_17_8",
+          "pitch": 47,
+          "startBeat": 11.25,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "bass_17_9",
+          "pitch": 52,
+          "startBeat": 13.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_17_10",
+          "pitch": 56,
+          "startBeat": 14.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_17_11",
+          "pitch": 49,
+          "startBeat": 15.25,
+          "durationBeats": 0.5,
+          "velocity": 79
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "pad_17",
+      "trackId": "pad",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "pad_17_0",
+          "pitch": 57,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 65
+        },
+        {
+          "id": "pad_17_1",
+          "pitch": 61,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_17_2",
+          "pitch": 64,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 69
+        },
+        {
+          "id": "pad_17_3",
+          "pitch": 68,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_17_4",
+          "pitch": 57,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 65
+        },
+        {
+          "id": "pad_17_5",
+          "pitch": 61,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_17_6",
+          "pitch": 62,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 69
+        },
+        {
+          "id": "pad_17_7",
+          "pitch": 66,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_17_8",
+          "pitch": 57,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 65
+        },
+        {
+          "id": "pad_17_9",
+          "pitch": 59,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_17_10",
+          "pitch": 61,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_17_11",
+          "pitch": 64,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 69
+        },
+        {
+          "id": "pad_17_12",
+          "pitch": 56,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 63
+        },
+        {
+          "id": "pad_17_13",
+          "pitch": 59,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 65
+        },
+        {
+          "id": "pad_17_14",
+          "pitch": 61,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 67
+        },
+        {
+          "id": "pad_17_15",
+          "pitch": 64,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 67
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "arp_17",
+      "trackId": "arp",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "arp_17_0",
+          "pitch": 64,
+          "startBeat": 0.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "arp_17_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "arp_17_2",
+          "pitch": 73,
+          "startBeat": 2.5,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "arp_17_3",
+          "pitch": 69,
+          "startBeat": 3,
+          "durationBeats": 0.5,
+          "velocity": 73
+        },
+        {
+          "id": "arp_17_4",
+          "pitch": 66,
+          "startBeat": 4.5,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "arp_17_5",
+          "pitch": 69,
+          "startBeat": 5,
+          "durationBeats": 0.5,
+          "velocity": 82
+        },
+        {
+          "id": "arp_17_6",
+          "pitch": 73,
+          "startBeat": 6,
+          "durationBeats": 0.5,
+          "velocity": 79
+        },
+        {
+          "id": "arp_17_7",
+          "pitch": 64,
+          "startBeat": 8.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "arp_17_8",
+          "pitch": 71,
+          "startBeat": 9.5,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "arp_17_9",
+          "pitch": 76,
+          "startBeat": 10.5,
+          "durationBeats": 0.5,
+          "velocity": 86
+        },
+        {
+          "id": "arp_17_10",
+          "pitch": 73,
+          "startBeat": 11,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "arp_17_11",
+          "pitch": 68,
+          "startBeat": 12.5,
+          "durationBeats": 0.5,
+          "velocity": 79
+        },
+        {
+          "id": "arp_17_12",
+          "pitch": 73,
+          "startBeat": 13.5,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "arp_17_13",
+          "pitch": 71,
+          "startBeat": 15,
+          "durationBeats": 0.5,
+          "velocity": 75
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "keys_17",
+      "trackId": "keys",
+      "name": "Lift",
+      "startBar": 17,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "keys_17_0",
+          "pitch": 61,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_17_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 75
+        },
+        {
+          "id": "keys_17_2",
+          "pitch": 57,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 60
+        },
+        {
+          "id": "keys_17_3",
+          "pitch": 64,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 61
+        },
+        {
+          "id": "keys_17_4",
+          "pitch": 57,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_17_5",
+          "pitch": 66,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 77
+        },
+        {
+          "id": "keys_17_6",
+          "pitch": 61,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 60
+        },
+        {
+          "id": "keys_17_7",
+          "pitch": 69,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 62
+        },
+        {
+          "id": "keys_17_8",
+          "pitch": 57,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_17_9",
+          "pitch": 71,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 77
+        },
+        {
+          "id": "keys_17_10",
+          "pitch": 61,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 60
+        },
+        {
+          "id": "keys_17_11",
+          "pitch": 64,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 61
+        },
+        {
+          "id": "keys_17_12",
+          "pitch": 56,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_17_13",
+          "pitch": 61,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 75
+        },
+        {
+          "id": "keys_17_14",
+          "pitch": 56,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 65
+        },
+        {
+          "id": "keys_17_15",
+          "pitch": 59,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 67
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "kick_25",
+      "trackId": "kick",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "kick_25_0",
+          "pitch": 36,
+          "startBeat": 0,
+          "durationBeats": 0.25,
+          "velocity": 108
+        },
+        {
+          "id": "kick_25_1",
+          "pitch": 36,
+          "startBeat": 1,
+          "durationBeats": 0.25,
+          "velocity": 102
+        },
+        {
+          "id": "kick_25_2",
+          "pitch": 36,
+          "startBeat": 2,
+          "durationBeats": 0.25,
+          "velocity": 106
+        },
+        {
+          "id": "kick_25_3",
+          "pitch": 36,
+          "startBeat": 3,
+          "durationBeats": 0.25,
+          "velocity": 100
+        },
+        {
+          "id": "kick_25_4",
+          "pitch": 36,
+          "startBeat": 4,
+          "durationBeats": 0.25,
+          "velocity": 108
+        },
+        {
+          "id": "kick_25_5",
+          "pitch": 36,
+          "startBeat": 5,
+          "durationBeats": 0.25,
+          "velocity": 102
+        },
+        {
+          "id": "kick_25_6",
+          "pitch": 36,
+          "startBeat": 6,
+          "durationBeats": 0.25,
+          "velocity": 106
+        },
+        {
+          "id": "kick_25_7",
+          "pitch": 36,
+          "startBeat": 7,
+          "durationBeats": 0.25,
+          "velocity": 100
+        },
+        {
+          "id": "kick_25_8",
+          "pitch": 36,
+          "startBeat": 7.75,
+          "durationBeats": 0.25,
+          "velocity": 78
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "clap_25",
+      "trackId": "clap",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "clap_25_0",
+          "pitch": 39,
+          "startBeat": 1,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "clap_25_1",
+          "pitch": 39,
+          "startBeat": 3,
+          "durationBeats": 0.25,
+          "velocity": 102
+        },
+        {
+          "id": "clap_25_2",
+          "pitch": 39,
+          "startBeat": 5,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "clap_25_3",
+          "pitch": 37,
+          "startBeat": 6.75,
+          "durationBeats": 0.125,
+          "velocity": 46
+        },
+        {
+          "id": "clap_25_4",
+          "pitch": 39,
+          "startBeat": 7,
+          "durationBeats": 0.25,
+          "velocity": 102
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "hats_25",
+      "trackId": "hats",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "hats_25_0",
+          "pitch": 42,
+          "startBeat": 0.5,
+          "durationBeats": 0.25,
+          "velocity": 82
+        },
+        {
+          "id": "hats_25_1",
+          "pitch": 46,
+          "startBeat": 1.5,
+          "durationBeats": 0.375,
+          "velocity": 88
+        },
+        {
+          "id": "hats_25_2",
+          "pitch": 44,
+          "startBeat": 2.25,
+          "durationBeats": 0.125,
+          "velocity": 54
+        },
+        {
+          "id": "hats_25_3",
+          "pitch": 42,
+          "startBeat": 2.5,
+          "durationBeats": 0.25,
+          "velocity": 80
+        },
+        {
+          "id": "hats_25_4",
+          "pitch": 46,
+          "startBeat": 3.5,
+          "durationBeats": 0.375,
+          "velocity": 92
+        },
+        {
+          "id": "hats_25_5",
+          "pitch": 42,
+          "startBeat": 4.5,
+          "durationBeats": 0.25,
+          "velocity": 84
+        },
+        {
+          "id": "hats_25_6",
+          "pitch": 46,
+          "startBeat": 5.5,
+          "durationBeats": 0.375,
+          "velocity": 88
+        },
+        {
+          "id": "hats_25_7",
+          "pitch": 42,
+          "startBeat": 6.25,
+          "durationBeats": 0.125,
+          "velocity": 58
+        },
+        {
+          "id": "hats_25_8",
+          "pitch": 44,
+          "startBeat": 6.5,
+          "durationBeats": 0.25,
+          "velocity": 76
+        },
+        {
+          "id": "hats_25_9",
+          "pitch": 46,
+          "startBeat": 7.5,
+          "durationBeats": 0.375,
+          "velocity": 94
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "sub_25",
+      "trackId": "sub",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "sub_25_0",
+          "pitch": 30,
+          "startBeat": 0.5,
+          "durationBeats": 1,
+          "velocity": 92
+        },
+        {
+          "id": "sub_25_1",
+          "pitch": 30,
+          "startBeat": 2.5,
+          "durationBeats": 0.75,
+          "velocity": 88
+        },
+        {
+          "id": "sub_25_2",
+          "pitch": 37,
+          "startBeat": 3.5,
+          "durationBeats": 0.5,
+          "velocity": 78
+        },
+        {
+          "id": "sub_25_3",
+          "pitch": 38,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 92
+        },
+        {
+          "id": "sub_25_4",
+          "pitch": 38,
+          "startBeat": 6.5,
+          "durationBeats": 0.75,
+          "velocity": 88
+        },
+        {
+          "id": "sub_25_5",
+          "pitch": 33,
+          "startBeat": 7.5,
+          "durationBeats": 0.5,
+          "velocity": 78
+        },
+        {
+          "id": "sub_25_6",
+          "pitch": 33,
+          "startBeat": 8.5,
+          "durationBeats": 1,
+          "velocity": 92
+        },
+        {
+          "id": "sub_25_7",
+          "pitch": 33,
+          "startBeat": 10.5,
+          "durationBeats": 0.75,
+          "velocity": 88
+        },
+        {
+          "id": "sub_25_8",
+          "pitch": 40,
+          "startBeat": 11.5,
+          "durationBeats": 0.5,
+          "velocity": 78
+        },
+        {
+          "id": "sub_25_9",
+          "pitch": 40,
+          "startBeat": 12.5,
+          "durationBeats": 1,
+          "velocity": 92
+        },
+        {
+          "id": "sub_25_10",
+          "pitch": 40,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 88
+        },
+        {
+          "id": "sub_25_11",
+          "pitch": 35,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 76
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "bass_25",
+      "trackId": "bass",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "bass_25_0",
+          "pitch": 54,
+          "startBeat": 1.75,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "bass_25_1",
+          "pitch": 49,
+          "startBeat": 2.75,
+          "durationBeats": 0.5,
+          "velocity": 80
+        },
+        {
+          "id": "bass_25_2",
+          "pitch": 52,
+          "startBeat": 3.25,
+          "durationBeats": 0.5,
+          "velocity": 86
+        },
+        {
+          "id": "bass_25_3",
+          "pitch": 50,
+          "startBeat": 5.75,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "bass_25_4",
+          "pitch": 54,
+          "startBeat": 6.75,
+          "durationBeats": 0.5,
+          "velocity": 80
+        },
+        {
+          "id": "bass_25_5",
+          "pitch": 49,
+          "startBeat": 7.25,
+          "durationBeats": 0.5,
+          "velocity": 86
+        },
+        {
+          "id": "bass_25_6",
+          "pitch": 45,
+          "startBeat": 9.75,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "bass_25_7",
+          "pitch": 52,
+          "startBeat": 10.75,
+          "durationBeats": 0.5,
+          "velocity": 80
+        },
+        {
+          "id": "bass_25_8",
+          "pitch": 47,
+          "startBeat": 11.25,
+          "durationBeats": 0.5,
+          "velocity": 86
+        },
+        {
+          "id": "bass_25_9",
+          "pitch": 52,
+          "startBeat": 13.75,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "bass_25_10",
+          "pitch": 56,
+          "startBeat": 14.75,
+          "durationBeats": 0.5,
+          "velocity": 80
+        },
+        {
+          "id": "bass_25_11",
+          "pitch": 49,
+          "startBeat": 15.25,
+          "durationBeats": 0.5,
+          "velocity": 82
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "pad_25",
+      "trackId": "pad",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "pad_25_0",
+          "pitch": 57,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 68
+        },
+        {
+          "id": "pad_25_1",
+          "pitch": 61,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 70
+        },
+        {
+          "id": "pad_25_2",
+          "pitch": 64,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 72
+        },
+        {
+          "id": "pad_25_3",
+          "pitch": 68,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 70
+        },
+        {
+          "id": "pad_25_4",
+          "pitch": 57,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 68
+        },
+        {
+          "id": "pad_25_5",
+          "pitch": 61,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 70
+        },
+        {
+          "id": "pad_25_6",
+          "pitch": 62,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 72
+        },
+        {
+          "id": "pad_25_7",
+          "pitch": 66,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 70
+        },
+        {
+          "id": "pad_25_8",
+          "pitch": 57,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 68
+        },
+        {
+          "id": "pad_25_9",
+          "pitch": 59,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 70
+        },
+        {
+          "id": "pad_25_10",
+          "pitch": 61,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 70
+        },
+        {
+          "id": "pad_25_11",
+          "pitch": 64,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 72
+        },
+        {
+          "id": "pad_25_12",
+          "pitch": 56,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 66
+        },
+        {
+          "id": "pad_25_13",
+          "pitch": 59,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 68
+        },
+        {
+          "id": "pad_25_14",
+          "pitch": 61,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 70
+        },
+        {
+          "id": "pad_25_15",
+          "pitch": 64,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 70
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "arp_25",
+      "trackId": "arp",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "arp_25_0",
+          "pitch": 64,
+          "startBeat": 0.5,
+          "durationBeats": 0.5,
+          "velocity": 78
+        },
+        {
+          "id": "arp_25_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "arp_25_2",
+          "pitch": 73,
+          "startBeat": 2.5,
+          "durationBeats": 0.5,
+          "velocity": 88
+        },
+        {
+          "id": "arp_25_3",
+          "pitch": 69,
+          "startBeat": 3,
+          "durationBeats": 0.5,
+          "velocity": 76
+        },
+        {
+          "id": "arp_25_4",
+          "pitch": 66,
+          "startBeat": 4.5,
+          "durationBeats": 0.5,
+          "velocity": 80
+        },
+        {
+          "id": "arp_25_5",
+          "pitch": 69,
+          "startBeat": 5,
+          "durationBeats": 0.5,
+          "velocity": 85
+        },
+        {
+          "id": "arp_25_6",
+          "pitch": 73,
+          "startBeat": 6,
+          "durationBeats": 0.5,
+          "velocity": 82
+        },
+        {
+          "id": "arp_25_7",
+          "pitch": 64,
+          "startBeat": 8.5,
+          "durationBeats": 0.5,
+          "velocity": 78
+        },
+        {
+          "id": "arp_25_8",
+          "pitch": 71,
+          "startBeat": 9.5,
+          "durationBeats": 0.5,
+          "velocity": 86
+        },
+        {
+          "id": "arp_25_9",
+          "pitch": 76,
+          "startBeat": 10.5,
+          "durationBeats": 0.5,
+          "velocity": 90
+        },
+        {
+          "id": "arp_25_10",
+          "pitch": 73,
+          "startBeat": 11,
+          "durationBeats": 0.5,
+          "velocity": 80
+        },
+        {
+          "id": "arp_25_11",
+          "pitch": 68,
+          "startBeat": 12.5,
+          "durationBeats": 0.5,
+          "velocity": 82
+        },
+        {
+          "id": "arp_25_12",
+          "pitch": 73,
+          "startBeat": 13.5,
+          "durationBeats": 0.5,
+          "velocity": 86
+        },
+        {
+          "id": "arp_25_13",
+          "pitch": 71,
+          "startBeat": 15,
+          "durationBeats": 0.5,
+          "velocity": 78
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "lead_25",
+      "trackId": "lead",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "lead_25_0",
+          "pitch": 73,
+          "startBeat": 0,
+          "durationBeats": 1.5,
+          "velocity": 92
+        },
+        {
+          "id": "lead_25_1",
+          "pitch": 69,
+          "startBeat": 1.5,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "lead_25_2",
+          "pitch": 68,
+          "startBeat": 2,
+          "durationBeats": 1.5,
+          "velocity": 88
+        },
+        {
+          "id": "lead_25_3",
+          "pitch": 69,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 86
+        },
+        {
+          "id": "lead_25_4",
+          "pitch": 73,
+          "startBeat": 5.5,
+          "durationBeats": 2,
+          "velocity": 94
+        },
+        {
+          "id": "lead_25_5",
+          "pitch": 76,
+          "startBeat": 8.5,
+          "durationBeats": 1.5,
+          "velocity": 96
+        },
+        {
+          "id": "lead_25_6",
+          "pitch": 71,
+          "startBeat": 10.5,
+          "durationBeats": 1.5,
+          "velocity": 88
+        },
+        {
+          "id": "lead_25_7",
+          "pitch": 73,
+          "startBeat": 12.5,
+          "durationBeats": 1.5,
+          "velocity": 90
+        },
+        {
+          "id": "lead_25_8",
+          "pitch": 68,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 82
+        },
+        {
+          "id": "lead_25_9",
+          "pitch": 71,
+          "startBeat": 15.25,
+          "durationBeats": 0.75,
+          "velocity": 86
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "keys_25",
+      "trackId": "keys",
+      "name": "Signal Bloom",
+      "startBar": 25,
+      "lengthBars": 16,
+      "muted": false,
+      "notes": [
+        {
+          "id": "keys_25_0",
+          "pitch": 61,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 76
+        },
+        {
+          "id": "keys_25_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 78
+        },
+        {
+          "id": "keys_25_2",
+          "pitch": 57,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 62
+        },
+        {
+          "id": "keys_25_3",
+          "pitch": 64,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 64
+        },
+        {
+          "id": "keys_25_4",
+          "pitch": 57,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 76
+        },
+        {
+          "id": "keys_25_5",
+          "pitch": 66,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 80
+        },
+        {
+          "id": "keys_25_6",
+          "pitch": 61,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 62
+        },
+        {
+          "id": "keys_25_7",
+          "pitch": 69,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 65
+        },
+        {
+          "id": "keys_25_8",
+          "pitch": 57,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 76
+        },
+        {
+          "id": "keys_25_9",
+          "pitch": 71,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 80
+        },
+        {
+          "id": "keys_25_10",
+          "pitch": 61,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 62
+        },
+        {
+          "id": "keys_25_11",
+          "pitch": 64,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 64
+        },
+        {
+          "id": "keys_25_12",
+          "pitch": 56,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 76
+        },
+        {
+          "id": "keys_25_13",
+          "pitch": 61,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 78
+        },
+        {
+          "id": "keys_25_14",
+          "pitch": 56,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 68
+        },
+        {
+          "id": "keys_25_15",
+          "pitch": 59,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 70
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "pad_41",
+      "trackId": "pad",
+      "name": "Afterimage",
+      "startBar": 41,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "pad_41_0",
+          "pitch": 57,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 53
+        },
+        {
+          "id": "pad_41_1",
+          "pitch": 61,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 55
+        },
+        {
+          "id": "pad_41_2",
+          "pitch": 64,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 56
+        },
+        {
+          "id": "pad_41_3",
+          "pitch": 68,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 55
+        },
+        {
+          "id": "pad_41_4",
+          "pitch": 57,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 53
+        },
+        {
+          "id": "pad_41_5",
+          "pitch": 61,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 55
+        },
+        {
+          "id": "pad_41_6",
+          "pitch": 62,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 56
+        },
+        {
+          "id": "pad_41_7",
+          "pitch": 66,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 55
+        },
+        {
+          "id": "pad_41_8",
+          "pitch": 57,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 53
+        },
+        {
+          "id": "pad_41_9",
+          "pitch": 59,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 55
+        },
+        {
+          "id": "pad_41_10",
+          "pitch": 61,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 55
+        },
+        {
+          "id": "pad_41_11",
+          "pitch": 64,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 56
+        },
+        {
+          "id": "pad_41_12",
+          "pitch": 56,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 51
+        },
+        {
+          "id": "pad_41_13",
+          "pitch": 59,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 53
+        },
+        {
+          "id": "pad_41_14",
+          "pitch": 61,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 55
+        },
+        {
+          "id": "pad_41_15",
+          "pitch": 64,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 55
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "keys_41",
+      "trackId": "keys",
+      "name": "Afterimage",
+      "startBar": 41,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "keys_41_0",
+          "pitch": 61,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 59
+        },
+        {
+          "id": "keys_41_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 61
+        },
+        {
+          "id": "keys_41_2",
+          "pitch": 57,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 48
+        },
+        {
+          "id": "keys_41_3",
+          "pitch": 64,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 50
+        },
+        {
+          "id": "keys_41_4",
+          "pitch": 57,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 59
+        },
+        {
+          "id": "keys_41_5",
+          "pitch": 66,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 62
+        },
+        {
+          "id": "keys_41_6",
+          "pitch": 61,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 48
+        },
+        {
+          "id": "keys_41_7",
+          "pitch": 69,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 51
+        },
+        {
+          "id": "keys_41_8",
+          "pitch": 57,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 59
+        },
+        {
+          "id": "keys_41_9",
+          "pitch": 71,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 62
+        },
+        {
+          "id": "keys_41_10",
+          "pitch": 61,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 48
+        },
+        {
+          "id": "keys_41_11",
+          "pitch": 64,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 50
+        },
+        {
+          "id": "keys_41_12",
+          "pitch": 56,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 59
+        },
+        {
+          "id": "keys_41_13",
+          "pitch": 61,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 61
+        },
+        {
+          "id": "keys_41_14",
+          "pitch": 56,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 53
+        },
+        {
+          "id": "keys_41_15",
+          "pitch": 59,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 55
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "arp_41",
+      "trackId": "arp",
+      "name": "Afterimage",
+      "startBar": 41,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "arp_41_0",
+          "pitch": 76,
+          "startBeat": 0.5,
+          "durationBeats": 0.5,
+          "velocity": 61
+        },
+        {
+          "id": "arp_41_1",
+          "pitch": 80,
+          "startBeat": 1,
+          "durationBeats": 0.5,
+          "velocity": 66
+        },
+        {
+          "id": "arp_41_2",
+          "pitch": 85,
+          "startBeat": 2.5,
+          "durationBeats": 0.5,
+          "velocity": 69
+        },
+        {
+          "id": "arp_41_3",
+          "pitch": 81,
+          "startBeat": 3,
+          "durationBeats": 0.5,
+          "velocity": 59
+        },
+        {
+          "id": "arp_41_4",
+          "pitch": 78,
+          "startBeat": 4.5,
+          "durationBeats": 0.5,
+          "velocity": 62
+        },
+        {
+          "id": "arp_41_5",
+          "pitch": 81,
+          "startBeat": 5,
+          "durationBeats": 0.5,
+          "velocity": 66
+        },
+        {
+          "id": "arp_41_6",
+          "pitch": 85,
+          "startBeat": 6,
+          "durationBeats": 0.5,
+          "velocity": 64
+        },
+        {
+          "id": "arp_41_7",
+          "pitch": 76,
+          "startBeat": 8.5,
+          "durationBeats": 0.5,
+          "velocity": 61
+        },
+        {
+          "id": "arp_41_8",
+          "pitch": 83,
+          "startBeat": 9.5,
+          "durationBeats": 0.5,
+          "velocity": 67
+        },
+        {
+          "id": "arp_41_9",
+          "pitch": 88,
+          "startBeat": 10.5,
+          "durationBeats": 0.5,
+          "velocity": 70
+        },
+        {
+          "id": "arp_41_10",
+          "pitch": 85,
+          "startBeat": 11,
+          "durationBeats": 0.5,
+          "velocity": 62
+        },
+        {
+          "id": "arp_41_11",
+          "pitch": 80,
+          "startBeat": 12.5,
+          "durationBeats": 0.5,
+          "velocity": 64
+        },
+        {
+          "id": "arp_41_12",
+          "pitch": 85,
+          "startBeat": 13.5,
+          "durationBeats": 0.5,
+          "velocity": 67
+        },
+        {
+          "id": "arp_41_13",
+          "pitch": 83,
+          "startBeat": 15,
+          "durationBeats": 0.5,
+          "velocity": 61
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "lead_41",
+      "trackId": "lead",
+      "name": "Afterimage",
+      "startBar": 41,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "lead_41_0",
+          "pitch": 73,
+          "startBeat": 0,
+          "durationBeats": 1.5,
+          "velocity": 72
+        },
+        {
+          "id": "lead_41_1",
+          "pitch": 69,
+          "startBeat": 1.5,
+          "durationBeats": 0.5,
+          "velocity": 66
+        },
+        {
+          "id": "lead_41_2",
+          "pitch": 68,
+          "startBeat": 2,
+          "durationBeats": 1.5,
+          "velocity": 69
+        },
+        {
+          "id": "lead_41_3",
+          "pitch": 69,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 67
+        },
+        {
+          "id": "lead_41_4",
+          "pitch": 73,
+          "startBeat": 5.5,
+          "durationBeats": 2,
+          "velocity": 73
+        },
+        {
+          "id": "lead_41_5",
+          "pitch": 76,
+          "startBeat": 8.5,
+          "durationBeats": 1.5,
+          "velocity": 75
+        },
+        {
+          "id": "lead_41_6",
+          "pitch": 71,
+          "startBeat": 10.5,
+          "durationBeats": 1.5,
+          "velocity": 69
+        },
+        {
+          "id": "lead_41_7",
+          "pitch": 73,
+          "startBeat": 12.5,
+          "durationBeats": 1.5,
+          "velocity": 70
+        },
+        {
+          "id": "lead_41_8",
+          "pitch": 68,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 64
+        },
+        {
+          "id": "lead_41_9",
+          "pitch": 71,
+          "startBeat": 15.25,
+          "durationBeats": 0.75,
+          "velocity": 67
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "kick_49",
+      "trackId": "kick",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "kick_49_0",
+          "pitch": 36,
+          "startBeat": 0,
+          "durationBeats": 0.25,
+          "velocity": 104
+        },
+        {
+          "id": "kick_49_1",
+          "pitch": 36,
+          "startBeat": 1,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "kick_49_2",
+          "pitch": 36,
+          "startBeat": 2,
+          "durationBeats": 0.25,
+          "velocity": 102
+        },
+        {
+          "id": "kick_49_3",
+          "pitch": 36,
+          "startBeat": 3,
+          "durationBeats": 0.25,
+          "velocity": 96
+        },
+        {
+          "id": "kick_49_4",
+          "pitch": 36,
+          "startBeat": 4,
+          "durationBeats": 0.25,
+          "velocity": 104
+        },
+        {
+          "id": "kick_49_5",
+          "pitch": 36,
+          "startBeat": 5,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "kick_49_6",
+          "pitch": 36,
+          "startBeat": 6,
+          "durationBeats": 0.25,
+          "velocity": 102
+        },
+        {
+          "id": "kick_49_7",
+          "pitch": 36,
+          "startBeat": 7,
+          "durationBeats": 0.25,
+          "velocity": 96
+        },
+        {
+          "id": "kick_49_8",
+          "pitch": 36,
+          "startBeat": 7.75,
+          "durationBeats": 0.25,
+          "velocity": 75
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "clap_49",
+      "trackId": "clap",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "clap_49_0",
+          "pitch": 39,
+          "startBeat": 1,
+          "durationBeats": 0.25,
+          "velocity": 94
+        },
+        {
+          "id": "clap_49_1",
+          "pitch": 39,
+          "startBeat": 3,
+          "durationBeats": 0.25,
+          "velocity": 98
+        },
+        {
+          "id": "clap_49_2",
+          "pitch": 39,
+          "startBeat": 5,
+          "durationBeats": 0.25,
+          "velocity": 94
+        },
+        {
+          "id": "clap_49_3",
+          "pitch": 37,
+          "startBeat": 6.75,
+          "durationBeats": 0.125,
+          "velocity": 44
+        },
+        {
+          "id": "clap_49_4",
+          "pitch": 39,
+          "startBeat": 7,
+          "durationBeats": 0.25,
+          "velocity": 98
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "hats_49",
+      "trackId": "hats",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "hats_49_0",
+          "pitch": 42,
+          "startBeat": 0.5,
+          "durationBeats": 0.25,
+          "velocity": 79
+        },
+        {
+          "id": "hats_49_1",
+          "pitch": 46,
+          "startBeat": 1.5,
+          "durationBeats": 0.375,
+          "velocity": 84
+        },
+        {
+          "id": "hats_49_2",
+          "pitch": 44,
+          "startBeat": 2.25,
+          "durationBeats": 0.125,
+          "velocity": 52
+        },
+        {
+          "id": "hats_49_3",
+          "pitch": 42,
+          "startBeat": 2.5,
+          "durationBeats": 0.25,
+          "velocity": 77
+        },
+        {
+          "id": "hats_49_4",
+          "pitch": 46,
+          "startBeat": 3.5,
+          "durationBeats": 0.375,
+          "velocity": 88
+        },
+        {
+          "id": "hats_49_5",
+          "pitch": 42,
+          "startBeat": 4.5,
+          "durationBeats": 0.25,
+          "velocity": 81
+        },
+        {
+          "id": "hats_49_6",
+          "pitch": 46,
+          "startBeat": 5.5,
+          "durationBeats": 0.375,
+          "velocity": 84
+        },
+        {
+          "id": "hats_49_7",
+          "pitch": 42,
+          "startBeat": 6.25,
+          "durationBeats": 0.125,
+          "velocity": 56
+        },
+        {
+          "id": "hats_49_8",
+          "pitch": 44,
+          "startBeat": 6.5,
+          "durationBeats": 0.25,
+          "velocity": 73
+        },
+        {
+          "id": "hats_49_9",
+          "pitch": 46,
+          "startBeat": 7.5,
+          "durationBeats": 0.375,
+          "velocity": 90
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 2
+    },
+    {
+      "id": "sub_49",
+      "trackId": "sub",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "sub_49_0",
+          "pitch": 30,
+          "startBeat": 0.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_49_1",
+          "pitch": 30,
+          "startBeat": 2.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_49_2",
+          "pitch": 37,
+          "startBeat": 3.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "sub_49_3",
+          "pitch": 38,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_49_4",
+          "pitch": 38,
+          "startBeat": 6.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_49_5",
+          "pitch": 33,
+          "startBeat": 7.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "sub_49_6",
+          "pitch": 33,
+          "startBeat": 8.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_49_7",
+          "pitch": 33,
+          "startBeat": 10.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_49_8",
+          "pitch": 40,
+          "startBeat": 11.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "sub_49_9",
+          "pitch": 40,
+          "startBeat": 12.5,
+          "durationBeats": 1,
+          "velocity": 88
+        },
+        {
+          "id": "sub_49_10",
+          "pitch": 40,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 84
+        },
+        {
+          "id": "sub_49_11",
+          "pitch": 35,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 73
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "bass_49",
+      "trackId": "bass",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "bass_49_0",
+          "pitch": 54,
+          "startBeat": 1.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_49_1",
+          "pitch": 49,
+          "startBeat": 2.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_49_2",
+          "pitch": 52,
+          "startBeat": 3.25,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "bass_49_3",
+          "pitch": 50,
+          "startBeat": 5.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_49_4",
+          "pitch": 54,
+          "startBeat": 6.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_49_5",
+          "pitch": 49,
+          "startBeat": 7.25,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "bass_49_6",
+          "pitch": 45,
+          "startBeat": 9.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_49_7",
+          "pitch": 52,
+          "startBeat": 10.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_49_8",
+          "pitch": 47,
+          "startBeat": 11.25,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "bass_49_9",
+          "pitch": 52,
+          "startBeat": 13.75,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "bass_49_10",
+          "pitch": 56,
+          "startBeat": 14.75,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "bass_49_11",
+          "pitch": 49,
+          "startBeat": 15.25,
+          "durationBeats": 0.5,
+          "velocity": 79
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "pad_49",
+      "trackId": "pad",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "pad_49_0",
+          "pitch": 57,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 65
+        },
+        {
+          "id": "pad_49_1",
+          "pitch": 61,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_49_2",
+          "pitch": 64,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 69
+        },
+        {
+          "id": "pad_49_3",
+          "pitch": 68,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_49_4",
+          "pitch": 57,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 65
+        },
+        {
+          "id": "pad_49_5",
+          "pitch": 61,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_49_6",
+          "pitch": 62,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 69
+        },
+        {
+          "id": "pad_49_7",
+          "pitch": 66,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_49_8",
+          "pitch": 57,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 65
+        },
+        {
+          "id": "pad_49_9",
+          "pitch": 59,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_49_10",
+          "pitch": 61,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 67
+        },
+        {
+          "id": "pad_49_11",
+          "pitch": 64,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 69
+        },
+        {
+          "id": "pad_49_12",
+          "pitch": 56,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 63
+        },
+        {
+          "id": "pad_49_13",
+          "pitch": 59,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 65
+        },
+        {
+          "id": "pad_49_14",
+          "pitch": 61,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 67
+        },
+        {
+          "id": "pad_49_15",
+          "pitch": 64,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 67
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "arp_49",
+      "trackId": "arp",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "arp_49_0",
+          "pitch": 64,
+          "startBeat": 0.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "arp_49_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "arp_49_2",
+          "pitch": 73,
+          "startBeat": 2.5,
+          "durationBeats": 0.5,
+          "velocity": 84
+        },
+        {
+          "id": "arp_49_3",
+          "pitch": 69,
+          "startBeat": 3,
+          "durationBeats": 0.5,
+          "velocity": 73
+        },
+        {
+          "id": "arp_49_4",
+          "pitch": 66,
+          "startBeat": 4.5,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "arp_49_5",
+          "pitch": 69,
+          "startBeat": 5,
+          "durationBeats": 0.5,
+          "velocity": 82
+        },
+        {
+          "id": "arp_49_6",
+          "pitch": 73,
+          "startBeat": 6,
+          "durationBeats": 0.5,
+          "velocity": 79
+        },
+        {
+          "id": "arp_49_7",
+          "pitch": 64,
+          "startBeat": 8.5,
+          "durationBeats": 0.5,
+          "velocity": 75
+        },
+        {
+          "id": "arp_49_8",
+          "pitch": 71,
+          "startBeat": 9.5,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "arp_49_9",
+          "pitch": 76,
+          "startBeat": 10.5,
+          "durationBeats": 0.5,
+          "velocity": 86
+        },
+        {
+          "id": "arp_49_10",
+          "pitch": 73,
+          "startBeat": 11,
+          "durationBeats": 0.5,
+          "velocity": 77
+        },
+        {
+          "id": "arp_49_11",
+          "pitch": 68,
+          "startBeat": 12.5,
+          "durationBeats": 0.5,
+          "velocity": 79
+        },
+        {
+          "id": "arp_49_12",
+          "pitch": 73,
+          "startBeat": 13.5,
+          "durationBeats": 0.5,
+          "velocity": 83
+        },
+        {
+          "id": "arp_49_13",
+          "pitch": 71,
+          "startBeat": 15,
+          "durationBeats": 0.5,
+          "velocity": 75
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "lead_49",
+      "trackId": "lead",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "lead_49_0",
+          "pitch": 73,
+          "startBeat": 0,
+          "durationBeats": 1.5,
+          "velocity": 88
+        },
+        {
+          "id": "lead_49_1",
+          "pitch": 69,
+          "startBeat": 1.5,
+          "durationBeats": 0.5,
+          "velocity": 81
+        },
+        {
+          "id": "lead_49_2",
+          "pitch": 68,
+          "startBeat": 2,
+          "durationBeats": 1.5,
+          "velocity": 84
+        },
+        {
+          "id": "lead_49_3",
+          "pitch": 69,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 83
+        },
+        {
+          "id": "lead_49_4",
+          "pitch": 73,
+          "startBeat": 5.5,
+          "durationBeats": 2,
+          "velocity": 90
+        },
+        {
+          "id": "lead_49_5",
+          "pitch": 76,
+          "startBeat": 8.5,
+          "durationBeats": 1.5,
+          "velocity": 92
+        },
+        {
+          "id": "lead_49_6",
+          "pitch": 71,
+          "startBeat": 10.5,
+          "durationBeats": 1.5,
+          "velocity": 84
+        },
+        {
+          "id": "lead_49_7",
+          "pitch": 73,
+          "startBeat": 12.5,
+          "durationBeats": 1.5,
+          "velocity": 86
+        },
+        {
+          "id": "lead_49_8",
+          "pitch": 68,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 79
+        },
+        {
+          "id": "lead_49_9",
+          "pitch": 71,
+          "startBeat": 15.25,
+          "durationBeats": 0.75,
+          "velocity": 83
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "keys_49",
+      "trackId": "keys",
+      "name": "Reprise",
+      "startBar": 49,
+      "lengthBars": 8,
+      "muted": false,
+      "notes": [
+        {
+          "id": "keys_49_0",
+          "pitch": 61,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_49_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 75
+        },
+        {
+          "id": "keys_49_2",
+          "pitch": 57,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 60
+        },
+        {
+          "id": "keys_49_3",
+          "pitch": 64,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 61
+        },
+        {
+          "id": "keys_49_4",
+          "pitch": 57,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_49_5",
+          "pitch": 66,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 77
+        },
+        {
+          "id": "keys_49_6",
+          "pitch": 61,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 60
+        },
+        {
+          "id": "keys_49_7",
+          "pitch": 69,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 62
+        },
+        {
+          "id": "keys_49_8",
+          "pitch": 57,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_49_9",
+          "pitch": 71,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 77
+        },
+        {
+          "id": "keys_49_10",
+          "pitch": 61,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 60
+        },
+        {
+          "id": "keys_49_11",
+          "pitch": 64,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 61
+        },
+        {
+          "id": "keys_49_12",
+          "pitch": 56,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 73
+        },
+        {
+          "id": "keys_49_13",
+          "pitch": 61,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 75
+        },
+        {
+          "id": "keys_49_14",
+          "pitch": 56,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 65
+        },
+        {
+          "id": "keys_49_15",
+          "pitch": 59,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 67
+        }
+      ],
+      "ccEvents": [],
+      "loopLengthBars": 4
+    },
+    {
+      "id": "pad_57",
+      "trackId": "pad",
+      "name": "Last Light",
+      "startBar": 57,
+      "lengthBars": 4,
+      "muted": false,
+      "notes": [
+        {
+          "id": "pad_57_0",
+          "pitch": 57,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 49
+        },
+        {
+          "id": "pad_57_1",
+          "pitch": 61,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_57_2",
+          "pitch": 64,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 52
+        },
+        {
+          "id": "pad_57_3",
+          "pitch": 68,
+          "startBeat": 0,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_57_4",
+          "pitch": 57,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 49
+        },
+        {
+          "id": "pad_57_5",
+          "pitch": 61,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_57_6",
+          "pitch": 62,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 52
+        },
+        {
+          "id": "pad_57_7",
+          "pitch": 66,
+          "startBeat": 4,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_57_8",
+          "pitch": 57,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 49
+        },
+        {
+          "id": "pad_57_9",
+          "pitch": 59,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_57_10",
+          "pitch": 61,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 50
+        },
+        {
+          "id": "pad_57_11",
+          "pitch": 64,
+          "startBeat": 8,
+          "durationBeats": 3.75,
+          "velocity": 52
+        },
+        {
+          "id": "pad_57_12",
+          "pitch": 56,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 48
+        },
+        {
+          "id": "pad_57_13",
+          "pitch": 59,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 49
+        },
+        {
+          "id": "pad_57_14",
+          "pitch": 61,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 50
+        },
+        {
+          "id": "pad_57_15",
+          "pitch": 64,
+          "startBeat": 12,
+          "durationBeats": 3,
+          "velocity": 50
+        }
+      ],
+      "ccEvents": []
+    },
+    {
+      "id": "keys_57",
+      "trackId": "keys",
+      "name": "Last Light",
+      "startBar": 57,
+      "lengthBars": 4,
+      "muted": false,
+      "notes": [
+        {
+          "id": "keys_57_0",
+          "pitch": 61,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_57_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 1.5,
+          "velocity": 56
+        },
+        {
+          "id": "keys_57_2",
+          "pitch": 57,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 45
+        },
+        {
+          "id": "keys_57_3",
+          "pitch": 64,
+          "startBeat": 3,
+          "durationBeats": 0.75,
+          "velocity": 46
+        },
+        {
+          "id": "keys_57_4",
+          "pitch": 57,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_57_5",
+          "pitch": 66,
+          "startBeat": 5,
+          "durationBeats": 1.5,
+          "velocity": 58
+        },
+        {
+          "id": "keys_57_6",
+          "pitch": 61,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 45
+        },
+        {
+          "id": "keys_57_7",
+          "pitch": 69,
+          "startBeat": 7,
+          "durationBeats": 0.75,
+          "velocity": 47
+        },
+        {
+          "id": "keys_57_8",
+          "pitch": 57,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_57_9",
+          "pitch": 71,
+          "startBeat": 9,
+          "durationBeats": 1.5,
+          "velocity": 58
+        },
+        {
+          "id": "keys_57_10",
+          "pitch": 61,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 45
+        },
+        {
+          "id": "keys_57_11",
+          "pitch": 64,
+          "startBeat": 11,
+          "durationBeats": 0.75,
+          "velocity": 46
+        },
+        {
+          "id": "keys_57_12",
+          "pitch": 56,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 55
+        },
+        {
+          "id": "keys_57_13",
+          "pitch": 61,
+          "startBeat": 13,
+          "durationBeats": 1.5,
+          "velocity": 56
+        },
+        {
+          "id": "keys_57_14",
+          "pitch": 56,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 49
+        },
+        {
+          "id": "keys_57_15",
+          "pitch": 59,
+          "startBeat": 15.5,
+          "durationBeats": 0.5,
+          "velocity": 50
+        }
+      ],
+      "ccEvents": []
+    },
+    {
+      "id": "lead_57",
+      "trackId": "lead",
+      "name": "Last Light",
+      "startBar": 57,
+      "lengthBars": 4,
+      "muted": false,
+      "notes": [
+        {
+          "id": "lead_57_0",
+          "pitch": 73,
+          "startBeat": 0,
+          "durationBeats": 1.5,
+          "velocity": 66
+        },
+        {
+          "id": "lead_57_1",
+          "pitch": 69,
+          "startBeat": 1.5,
+          "durationBeats": 0.5,
+          "velocity": 60
+        },
+        {
+          "id": "lead_57_2",
+          "pitch": 68,
+          "startBeat": 2,
+          "durationBeats": 1.5,
+          "velocity": 63
+        },
+        {
+          "id": "lead_57_3",
+          "pitch": 69,
+          "startBeat": 4.5,
+          "durationBeats": 1,
+          "velocity": 62
+        },
+        {
+          "id": "lead_57_4",
+          "pitch": 73,
+          "startBeat": 5.5,
+          "durationBeats": 2,
+          "velocity": 68
+        },
+        {
+          "id": "lead_57_5",
+          "pitch": 76,
+          "startBeat": 8.5,
+          "durationBeats": 1.5,
+          "velocity": 69
+        },
+        {
+          "id": "lead_57_6",
+          "pitch": 71,
+          "startBeat": 10.5,
+          "durationBeats": 1.5,
+          "velocity": 63
+        },
+        {
+          "id": "lead_57_7",
+          "pitch": 73,
+          "startBeat": 12.5,
+          "durationBeats": 1.5,
+          "velocity": 65
+        },
+        {
+          "id": "lead_57_8",
+          "pitch": 68,
+          "startBeat": 14.5,
+          "durationBeats": 0.75,
+          "velocity": 59
+        },
+        {
+          "id": "lead_57_9",
+          "pitch": 71,
+          "startBeat": 15.25,
+          "durationBeats": 0.75,
+          "velocity": 62
+        }
+      ],
+      "ccEvents": []
+    },
+    {
+      "id": "arp_57",
+      "trackId": "arp",
+      "name": "Last Light",
+      "startBar": 57,
+      "lengthBars": 4,
+      "muted": false,
+      "notes": [
+        {
+          "id": "arp_57_0",
+          "pitch": 64,
+          "startBeat": 0.5,
+          "durationBeats": 0.5,
+          "velocity": 56
+        },
+        {
+          "id": "arp_57_1",
+          "pitch": 68,
+          "startBeat": 1,
+          "durationBeats": 0.5,
+          "velocity": 60
+        },
+        {
+          "id": "arp_57_2",
+          "pitch": 73,
+          "startBeat": 2.5,
+          "durationBeats": 0.5,
+          "velocity": 63
+        },
+        {
+          "id": "arp_57_3",
+          "pitch": 69,
+          "startBeat": 3,
+          "durationBeats": 0.5,
+          "velocity": 55
+        },
+        {
+          "id": "arp_57_4",
+          "pitch": 66,
+          "startBeat": 4.5,
+          "durationBeats": 0.5,
+          "velocity": 58
+        },
+        {
+          "id": "arp_57_5",
+          "pitch": 69,
+          "startBeat": 5,
+          "durationBeats": 0.5,
+          "velocity": 61
+        },
+        {
+          "id": "arp_57_6",
+          "pitch": 73,
+          "startBeat": 6,
+          "durationBeats": 0.5,
+          "velocity": 59
+        },
+        {
+          "id": "arp_57_7",
+          "pitch": 64,
+          "startBeat": 8.5,
+          "durationBeats": 0.5,
+          "velocity": 56
+        },
+        {
+          "id": "arp_57_8",
+          "pitch": 71,
+          "startBeat": 9.5,
+          "durationBeats": 0.5,
+          "velocity": 62
+        },
+        {
+          "id": "arp_57_9",
+          "pitch": 76,
+          "startBeat": 10.5,
+          "durationBeats": 0.5,
+          "velocity": 65
+        },
+        {
+          "id": "arp_57_10",
+          "pitch": 73,
+          "startBeat": 11,
+          "durationBeats": 0.5,
+          "velocity": 58
+        },
+        {
+          "id": "arp_57_11",
+          "pitch": 68,
+          "startBeat": 12.5,
+          "durationBeats": 0.5,
+          "velocity": 59
+        },
+        {
+          "id": "arp_57_12",
+          "pitch": 73,
+          "startBeat": 13.5,
+          "durationBeats": 0.5,
+          "velocity": 62
+        },
+        {
+          "id": "arp_57_13",
+          "pitch": 71,
+          "startBeat": 15,
+          "durationBeats": 0.5,
+          "velocity": 56
+        }
+      ],
+      "ccEvents": []
+    }
+  ],
+  "sections": [],
+  "automationLanes": [],
+  "referenceProfile": null
+}
