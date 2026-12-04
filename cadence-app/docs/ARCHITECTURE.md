@@ -132,7 +132,7 @@ cadence-daw/
 ## 3. 六大核心架构不变量（Architectural Invariants）
 
 1. **CommandBus 单一真相源（SSOT）**：
-   - `AI_TOOL_REGISTRY` 中的全部 **72 个 AI 工具** 与 UI 手工操作共同映射至 [src/types/commands.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/types/commands.ts) 的 **73 种 `DawCommand` 类型**，经 [src/engine/commandBus.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/engine/commandBus.ts) 的 `applyCommand()` / `applyCommandsTransaction()` 纯函数执行。
+   - `AI_TOOL_REGISTRY` 中的全部 **72 个 AI 工具** 与 UI 手工操作共同映射至 [src/types/commands.ts](../src/types/commands.ts) 的 **73 种 `DawCommand` 类型**，经 [src/engine/commandBus.ts](../src/engine/commandBus.ts) 的 `applyCommand()` / `applyCommandsTransaction()` 纯函数执行。
    - 锁定守卫（`track.locked` 与 `section.status === 'locked'`）在 `executeAiTool`、`commandBus`（含 `SELECT_SECTION_TAKE`）及重叠锁定段落的 Clip/Note/Automation 工具层同步强制执行。
 
 2. **瞬态预览 vs 单步 Undo，以及三态预览互斥**：
@@ -145,7 +145,7 @@ cadence-daw/
    - 集合兜底使用模块级常量 `EMPTY_LANES`，防止选择器每次返回新数组引用触发多余重渲染；`CursorToolBadge` 采用直接 DOM `translate3d` 更新，仅作用于标记了 `data-cursor-tool-canvas="true"` 的画布区域。
 
 4. **复合拍单一时间源（Compound Meter SSOT）**：
-   - 全项目统一调用 `getQuarterBeatsPerBar(timeSignature)`（来自 [src/utils/musicTheory.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/utils/musicTheory.ts)）换算每小节的四分音符拍数（如 `6/8 = 3` 拍、`3/4 = 3` 拍、`7/8 = 3.5` 拍），贯穿渲染、节拍器、SMF 导入导出、自动化插值、段落定位与 AI 编排。
+   - 全项目统一调用 `getQuarterBeatsPerBar(timeSignature)`（来自 [src/utils/musicTheory.ts](../src/utils/musicTheory.ts)）换算每小节的四分音符拍数（如 `6/8 = 3` 拍、`3/4 = 3` 拍、`7/8 = 3.5` 拍），贯穿渲染、节拍器、SMF 导入导出、自动化插值、段落定位与 AI 编排。
 
 5. **Portal 浮层隔离与捕获阶段 `Escape` 栈**：
    - `StudioSelect`、右键工具盒、段落 Block 卡片、`InlinePromptBar`、`MixingDiagnosticsDrawer` 与 `RollbackConflictModal` 均渲染到 `document.body` Portal 并做视口边界钳位。
@@ -249,10 +249,10 @@ flowchart LR
 
 | 安全域 | 防护机制 | 对应实现 |
 | :--- | :--- | :--- |
-| **Electron 沙盒与隔离** | `contextIsolation: true`、`nodeIntegration: false`、`sandbox: true`；拦截所有第三方弹窗（`setWindowOpenHandler` deny）；限制 `will-navigate` 与 `VITE_DEV_SERVER_URL` 仅允许 `file:` 或回环地址 | [electron/main.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/electron/main.ts)、[electron/preload.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/electron/preload.ts) |
-| **API 凭据安全** | `safeStorage` 按 Provider 独立记录加密状态并原子写入（`safeStorage` 不可用时拒绝明文落盘）；Gemini API Key 通过 `x-goog-api-key` 请求头传输（禁止放 URL Query）；IPC 返回错误前对 `key=` 与 `Bearer` 脱敏 | [electron/llmBridge.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/electron/llmBridge.ts) |
-| **本地 HTTP / MCP 防CSRF** | MCP 仅监听 `127.0.0.1`，移除通配 `*` CORS；Vite `/__cadence_agy/*` 与 `/mcp` 均强制校验回环 `Host`/`Origin`（违者 `403`）、`Content-Type`（`415`）及 `2 MB` 请求体上限（`413`）；AGY 代理仅放行回环 `http/https` 地址 | [electron/mcpServer.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/electron/mcpServer.ts)、[vite.config.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/vite.config.ts)、[electron/agyRunner.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/electron/agyRunner.ts) |
-| **IPC 输入校验与资源释放** | 校验 `provider` 枚举与请求载荷结构；窗口关闭/重载/渲染进程退出时立即调用 `flushPendingMcpCalls()` 与 `abortAllLlmStreams()` | [electron/main.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/electron/main.ts) |
+| **Electron 沙盒与隔离** | `contextIsolation: true`、`nodeIntegration: false`、`sandbox: true`；拦截所有第三方弹窗（`setWindowOpenHandler` deny）；限制 `will-navigate` 与 `VITE_DEV_SERVER_URL` 仅允许 `file:` 或回环地址 | [electron/main.ts](../electron/main.ts)、[electron/preload.ts](../electron/preload.ts) |
+| **API 凭据安全** | `safeStorage` 按 Provider 独立记录加密状态并原子写入（`safeStorage` 不可用时拒绝明文落盘）；Gemini API Key 通过 `x-goog-api-key` 请求头传输（禁止放 URL Query）；IPC 返回错误前对 `key=` 与 `Bearer` 脱敏 | [electron/llmBridge.ts](../electron/llmBridge.ts) |
+| **本地 HTTP / MCP 防CSRF** | MCP 仅监听 `127.0.0.1`，移除通配 `*` CORS；Vite `/__cadence_agy/*` 与 `/mcp` 均强制校验回环 `Host`/`Origin`（违者 `403`）、`Content-Type`（`415`）及 `2 MB` 请求体上限（`413`）；AGY 代理仅放行回环 `http/https` 地址 | [electron/mcpServer.ts](../electron/mcpServer.ts)、[vite.config.ts](../vite.config.ts)、[electron/agyRunner.ts](../electron/agyRunner.ts) |
+| **IPC 输入校验与资源释放** | 校验 `provider` 枚举与请求载荷结构；窗口关闭/重载/渲染进程退出时立即调用 `flushPendingMcpCalls()` 与 `abortAllLlmStreams()` | [electron/main.ts](../electron/main.ts) |
 
 ---
 
@@ -278,7 +278,7 @@ D:\AIformusic\.venv\Scripts\python.exe backend\test_render_engine.py
 
 ### 7.2 扩展模块规范
 - **新增 AI 工具 / DAW 指令**：
-  1. 在 [src/types/commands.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/types/commands.ts) 增加 `DawCommand` 联合分支，并在 [src/engine/commandBus.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/engine/commandBus.ts) 实现纯函数变更分支；
-  2. 在 [src/engine/aiTools.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/engine/aiTools.ts) 注册 `AI_TOOL_REGISTRY` 条目与 `executeAiTool` 执行分支（自动同步生效于内嵌 LLM 编排与 MCP `tools/list`）；
+  1. 在 [src/types/commands.ts](../src/types/commands.ts) 增加 `DawCommand` 联合分支，并在 [src/engine/commandBus.ts](../src/engine/commandBus.ts) 实现纯函数变更分支；
+  2. 在 [src/engine/aiTools.ts](../src/engine/aiTools.ts) 注册 `AI_TOOL_REGISTRY` 条目与 `executeAiTool` 执行分支（自动同步生效于内嵌 LLM 编排与 MCP `tools/list`）；
   3. 若需支持全局实体回滚校验，确保变更路径覆盖在 `computeProjectEntityHashes()` 中。
-- **新增内置效果器**：在 [src/data/fxLibrary.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/data/fxLibrary.ts) 注册定义，并在 [src/engine/audioEngine.ts](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/src/engine/audioEngine.ts) 与 [backend/render_engine.py](file:///c:/Users/%E6%9D%8E%E5%88%98%E7%88%BD/.gemini/antigravity/scratch/cadence-daw/backend/render_engine.py) 同步补充 DSP 节点以维持双引擎一致。
+- **新增内置效果器**：在 [src/data/fxLibrary.ts](../src/data/fxLibrary.ts) 注册定义，并在 [src/engine/audioEngine.ts](../src/engine/audioEngine.ts) 与 [backend/render_engine.py](../backend/render_engine.py) 同步补充 DSP 节点以维持双引擎一致。

@@ -1,12 +1,16 @@
 # Cadence
 
-**AI 原生 MIDI 音乐工作站。用自然语言修改指定的音轨和片段，再在时间线上继续编曲。**
+**AI 原生 MIDI 音乐工作站 · 从自然语言到可审阅的音符编辑**
 
 [观看 56 秒演示](deliverables/cadence-intro.mp4) · [试听《Signal Bloom》](assets/music/Signal%20Bloom.mp3) · [下载示例工程](assets/music/Signal%20Bloom.cadence.json) · [下载 9 轨 MIDI](deliverables/Signal%20Bloom%20-%20Cadence%20export.mid)
 
 [![Cadence 介绍片封面，右侧展示《Signal Bloom》的九轨编曲时间线](assets/readme/cadence-cover.webp)](deliverables/cadence-intro.mp4)
 
-## Cadence 怎么帮你编曲
+[产品工作流](#产品工作流) · [系统架构](#系统架构) · [实录演示](#实录演示) · [本地运行](#在本地打开示例) · [复现视频](#重新渲染或录制视频)
+
+## 产品工作流
+
+Cadence 把自然语言指令交给编曲工具，修改工程中的音轨、片段和音符。你可以在同一条时间线上审阅 AI 的编辑、接手手动调整，再导出项目文件和多轨 MIDI。
 
 | 能力 | 实际工作流 |
 | --- | --- |
@@ -19,7 +23,60 @@
 | :---: | :---: |
 | [![Cadence 的 Pending Review 面板显示 14 个音符变更及原版和修改版按钮](assets/readme/agent-review.webp)](assets/readme/agent-review.webp) | [![钢琴卷帘显示 Glass Arpeggio 的 Lift 片段及高亮的音符差异](assets/readme/piano-roll.webp)](assets/readme/piano-roll.webp) |
 
-## 实录演示 · Signal Bloom
+## 系统架构
+
+`CommandBus` 是 Cadence 的编曲内核。手工编曲和 AI 提出的修改都映射为强类型 `DawCommand`。同一份工程模型贯穿编辑、预览、撤销、MIDI 导出与音频混缩。
+
+[![Cadence 架构图。手工编辑、AI Agent 和本地 MCP 汇入 CommandBus，再由工程状态驱动实时播放、工程和 MIDI 导出与离线混缩](assets/readme/cadence-architecture.webp)](cadence-app/docs/ARCHITECTURE.md)
+
+| 模块 | 职责 | 源码入口 |
+| --- | --- | --- |
+| **编曲与交互** | React 组织工作台，Canvas 绘制编曲网格、钢琴卷帘和力度视图。 | [应用入口](cadence-app/src/App.tsx) · [钢琴卷帘](cadence-app/src/components/PianoRollView.tsx) |
+| **命令与工程状态** | 命令总线执行单条或批量修改，生成工程差异。Zustand 管理预览、撤销与重做。 | [命令类型](cadence-app/src/types/commands.ts) · [CommandBus](cadence-app/src/engine/commandBus.ts) · [状态管理](cadence-app/src/store/useDawStore.ts) |
+| **Agent 与工具** | 根据工程上下文编排本地制作工具、Antigravity CLI 或云端模型。工具层处理轨道锁与 MIDI 参数约束。 | [Agent 编排](cadence-app/src/engine/llmOrchestrator.ts) · [工具注册与执行](cadence-app/src/engine/aiTools.ts) · [本地 CLI 桥接](cadence-app/electron/agyRunner.ts) |
+| **音频与文件** | Web Audio 提供实时监听，桌面主进程桥接原生混缩。TypeScript 编解码器处理标准 MIDI 文件。 | [实时音频](cadence-app/src/engine/audioEngine.ts) · [MIDI 编解码](cadence-app/src/engine/midiFile.ts) · [离线渲染](cadence-app/backend/render_engine.py) |
+| **桌面进程与持久化** | Electron 通过隔离的 preload 接口访问文件、音频和模型服务。本地 MCP 绑定回环地址，原生工程保存使用临时文件写入后重命名。 | [Preload](cadence-app/electron/preload.ts) · [项目存储](cadence-app/electron/projectStore.ts) · [MCP 服务](cadence-app/electron/mcpServer.ts) |
+
+### AI 编辑如何进入工程
+
+```mermaid
+sequenceDiagram
+    actor User as 音乐人
+    participant Editor as 工作台
+    participant Agent as Agent 编排
+    participant Bus as CommandBus
+
+    User->>Editor: 选中片段并输入指令
+    Editor->>Agent: 发送指令、选区和工程快照
+    Agent->>Bus: 执行工具对应的 DawCommand
+    Bus-->>Agent: 返回候选工程与变更
+    Agent-->>Editor: 提交 PendingDiff 供审阅
+    Editor-->>User: A/B 切换并查看音符差异
+    alt 接受变更
+        User->>Editor: 接受
+        Editor-->>User: 提交候选版本并保留撤销点
+    else 还原变更
+        User->>Editor: 还原
+        Editor-->>User: 恢复编辑前的工程
+    end
+```
+
+待审差异保留修改前后的工程状态。AI 请求执行期间如果工程或试听状态发生冲突，工作台会丢弃过期提案，保留音乐人刚完成的编辑。
+
+### 实时监听与离线渲染
+
+```mermaid
+flowchart LR
+    Project["工程状态"] --> Live["Web Audio"]
+    Live --> Monitor["实时播放与监听"]
+    Project --> Synth["Electron IPC<br/>Python 逐轨合成"]
+    Synth --> Mix["效果、自动化与混音"]
+    Mix --> Export["FFmpeg 混缩<br/>可选分轨 WAV"]
+```
+
+浏览器使用 Web Audio 进行实时播放。桌面离线混缩以工程快照为输入，通过 FluidSynth 或 Surge XT 等本地音源合成各轨，经 Pedalboard 和 NumPy 处理效果链、自动化与混音，再由 FFmpeg 输出 WAV、FLAC 或 MP3。桌面还提供响度、真峰值与相位等混音诊断。 [完整架构说明](cadence-app/docs/ARCHITECTURE.md) · [音频分析实现](cadence-app/backend/audio_analyzer.py)
+
+## 实录演示
 
 《Signal Bloom》是一个 **120 BPM、4/4、升 F 小调**的示例工程，包含 **9 条音轨、42 个片段**。演示选中 Glass Arpeggio 的 **Lift** 片段（第 17–24 小节），请 Agent 微调音符时值与力度。Cadence 的本地制作工具提出了 14 个音符的变更。录屏中切换了原版和修改版，手动移动了一个音符，最后撤销编辑并导出了 MIDI。导出文件与示例工程原来的 MIDI 逐字节一致，片尾试听使用同一版本的成品音频。
 
@@ -70,7 +127,7 @@ python edit/render.py --scene review --preview
 
 | 目录 | 内容 |
 | --- | --- |
-| [cadence-app/](cadence-app/) | Cadence 源码、依赖锁文件、应用文档与测试。 |
+| [cadence-app/](cadence-app/) | Cadence 工作站源码、构建配置与测试。 |
 | [capture/](capture/) · [assets/capture/](assets/capture/) | Electron 录屏脚本及实录片段。 |
 | [edit/](edit/) | 剪辑时间线、字幕、图形与频谱渲染代码。 |
 | [assets/music/](assets/music/) | 《Signal Bloom》的编曲工程、原版 MIDI 和完整 MP3。 |
